@@ -1,0 +1,146 @@
+/* ==========================================================================
+   effects.css — movimento e efeitos visuais
+   Tudo aqui é opcional: o site funciona igual sem animação.
+   ========================================================================== */
+
+/* ---------- Aparecer ao rolar ([data-reveal]) ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition: opacity 0.85s var(--ease), transform 0.85s var(--ease);
+  transition-delay: calc(var(--d, 0) * 90ms);
+}
+
+.js [data-reveal="left"]  { transform: translate3d(-36px, 0, 0); }
+.js [data-reveal="right"] { transform: translate3d(36px, 0, 0); }
+.js [data-reveal="zoom"]  { transform: scale(0.94); }
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+[data-d="1"] { --d: 1; }
+[data-d="2"] { --d: 2; }
+[data-d="3"] { --d: 3; }
+[data-d="4"] { --d: 4; }
+
+/* ---------- Título do hero letra por letra ---------- */
+.js .char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(60%) rotate(6deg);
+  transition: opacity 0.6s var(--ease), transform 0.75s var(--ease);
+  transition-delay: calc(var(--i) * 45ms + 150ms);
+}
+
+.js .is-loaded .char {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Inclinação 3D com o mouse ([data-tilt]) ---------- */
+[data-tilt] {
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.5s var(--ease);
+}
+
+[data-tilt].is-tilting {
+  transition: transform 0.08s linear;
+}
+
+/* ---------- Desenho da âncora no fundo do hero ---------- */
+.hero__anchor * {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 2.6s 0.4s var(--ease) forwards;
+}
+
+/* ---------- Bolhas subindo ---------- */
+.bubble {
+  position: absolute;
+  bottom: -24px;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  border: 1.5px solid rgba(61, 155, 214, 0.45);
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.25), transparent 60%);
+  opacity: 0;
+  animation: bubble-up var(--t) linear var(--d) infinite;
+}
+
+/* ---------- Âncora descendo (faixa do versículo) ---------- */
+.js .drop__rope {
+  height: 0;
+}
+
+.js .is-visible .drop__rope {
+  animation: rope-drop 1.5s var(--ease) 0.2s forwards;
+}
+
+.js .is-visible .drop__anchor {
+  animation: anchor-sway 4.5s ease-in-out 1.7s infinite;
+}
+
+/* ---------- Animações ---------- */
+@keyframes wave-flow {
+  to { transform: translateX(-50%); }
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 90, 31, 0.6); }
+  80%, 100% { box-shadow: 0 0 0 10px rgba(255, 90, 31, 0); }
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes bubble-up {
+  0%   { opacity: 0; transform: translate3d(0, 0, 0); }
+  10%  { opacity: 0.85; }
+  100% { opacity: 0; transform: translate3d(var(--dx, 20px), -110vh, 0); }
+}
+
+@keyframes rope-drop {
+  to { height: 70px; }
+}
+
+@keyframes anchor-sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+@keyframes lightbox-in {
+  from { opacity: 0; transform: scale(0.96); }
+}
+
+@keyframes menu-in {
+  from { opacity: 0; transform: translateY(-8px); }
+}
+
+/* ---------- Quem prefere menos movimento ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal],
+  .js .char {
+    opacity: 1;
+    transform: none;
+  }
+
+  .js .drop__rope {
+    height: 70px;
+  }
+
+  .hero__anchor * {
+    stroke-dashoffset: 0;
+  }
+
+  .bubble {
+    display: none;
+  }
+}
