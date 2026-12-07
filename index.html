@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020a12">
+  <title>GC Ancorados — grupo de adolescentes, todo sábado às 14h30</title>
+  <meta name="description" content="GC Ancorados: grupo de crescimento de adolescentes de 15 a 17 anos, do ministério de jovens A13 da CC Videira Sul. Encontro todo sábado às 14h30. Fale com a gente no WhatsApp.">
+
+  <!-- Compartilhamento (troque o endereço da imagem pelo link completo quando o site estiver no ar) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="GC Ancorados — todo sábado às 14h30">
+  <meta property="og:description" content="Grupo de crescimento de adolescentes de 15 a 17 anos. Chama a gente no WhatsApp.">
+  <meta property="og:image" content="assets/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo do GC Ancorados: âncora com ondas sobre fundo azul-escuro">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Marca a página como "com JavaScript" antes de pintar (evita piscar) -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+
+  <!-- Ícones (usados com href="#i-nome" dentro de use) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></symbol>
+    <symbol id="i-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M8 11h8M4 14c0 4 3.5 7 8 7s8-3 8-7M4 14l-2 2M20 14l2 2"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="GC Ancorados, início">
+        <svg class="brand__icon" aria-hidden="true" focusable="false"><use href="#i-anchor"/></svg>
+        <span>GC Ancorados</span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#o-que-rola">O que rola</a></li>
+          <li><a href="#fotos">Fotos</a></li>
+          <li><a href="#primeira-vez">Primeira vez</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li class="site-nav__extra"><a href="https://www.instagram.com/gc.ancorados/" target="_blank" rel="noopener">Instagram @gc.ancorados</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn icon-btn--social" href="https://www.instagram.com/gc.ancorados/" target="_blank" rel="noopener" aria-label="Instagram do GC Ancorados">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg>
+        </a>
+        <a class="btn btn--primary btn--small" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>WhatsApp
+        </a>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="visually-hidden" data-menu-label>Abrir menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== 1. HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__glow"></span>
+        <svg class="hero__anchor" viewBox="0 0 200 260" focusable="false">
+          <circle cx="100" cy="30" r="16" pathLength="1"/>
+          <line x1="100" y1="46" x2="100" y2="236" pathLength="1"/>
+          <line x1="68" y1="76" x2="132" y2="76" pathLength="1"/>
+          <path d="M26 164C32 222 68 240 100 240C132 240 168 222 174 164" pathLength="1"/>
+          <path d="M10 150L26 166L46 154M190 150L174 166L154 154" pathLength="1"/>
+        </svg>
+        <span class="bubble" style="--x:6%;--s:14px;--t:13s;--d:0s;--dx:30px"></span>
+        <span class="bubble" style="--x:18%;--s:9px;--t:10s;--d:3s;--dx:-20px"></span>
+        <span class="bubble" style="--x:31%;--s:18px;--t:15s;--d:6s;--dx:25px"></span>
+        <span class="bubble" style="--x:47%;--s:10px;--t:11s;--d:1.5s;--dx:-30px"></span>
+        <span class="bubble" style="--x:60%;--s:16px;--t:14s;--d:8s;--dx:20px"></span>
+        <span class="bubble" style="--x:74%;--s:8px;--t:9s;--d:4s;--dx:-15px"></span>
+        <span class="bubble" style="--x:86%;--s:20px;--t:16s;--d:2s;--dx:-35px"></span>
+        <span class="bubble" style="--x:94%;--s:11px;--t:12s;--d:7s;--dx:15px"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__intro">
+          <p class="eyebrow" data-reveal>Grupo de crescimento · 15 a 17 anos</p>
+          <h1 class="hero__title" id="titulo-hero" aria-label="GC Ancorados">
+            <span class="hero__title-line hero__title-line--outline" aria-hidden="true">GC</span>
+            <span class="hero__title-line hero__title-line--main" data-split aria-hidden="true">Ancorados</span>
+          </h1>
+          <p class="hero__lead" data-reveal data-d="2">Adolescentes que se encontram todo sábado. Aqui tem louvor, papo reto sobre a Bíblia, amizade de verdade e muita resenha.</p>
+          <div class="hero__actions" data-reveal data-d="3">
+            <a class="btn btn--primary btn--magnetic" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Quero conhecer o GC
+            </a>
+            <a class="text-link" href="#primeira-vez">Como funciona</a>
+          </div>
+        </div>
+
+        <div class="hero__schedule" data-reveal data-d="4">
+          <div class="schedule" role="group" aria-label="Horários">
+            <div class="schedule__item">
+              <p class="schedule__label">GC · todo sábado</p>
+              <p class="time">14h30</p>
+            </div>
+            <div class="schedule__item">
+              <p class="schedule__label">Culto · todo domingo</p>
+              <p class="time">17h00</p>
+              <p class="schedule__place">CC Videira Sul</p>
+            </div>
+          </div>
+          <p class="next-pill" id="next-pill" hidden>
+            <span class="next-pill__dot" aria-hidden="true"></span>
+            <span data-next-text></span>
+          </p>
+        </div>
+
+        <div class="hero__media" data-reveal="zoom" data-d="2">
+          <div class="hero__tilt" data-tilt="5">
+            <figure class="photo hero__photo">
+              <button class="photo__media" type="button" data-lightbox data-full="assets/images/hero.webp"
+                      data-alt="Grupo de adolescentes e jovens do GC Ancorados reunidos à noite, fazendo sinais com as mãos para a foto."
+                      aria-label="Ampliar foto da galera do GC">
+                <img src="assets/images/hero.webp"
+                     srcset="assets/images/hero-sm.webp 640w, assets/images/hero.webp 1200w"
+                     sizes="(max-width: 960px) 92vw, 520px"
+                     width="1200" height="1052" fetchpriority="high"
+                     alt="Grupo de adolescentes e jovens do GC Ancorados reunidos à noite, fazendo sinais com as mãos para a foto.">
+                <span class="photo__hint" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+              </button>
+            </figure>
+            <img class="hero__seal" src="assets/logo-sm.webp" width="340" height="351" alt="">
+          </div>
+        </div>
+      </div>
+
+      <div class="wave wave--bottom" aria-hidden="true" style="--wave-fill: var(--color-night)">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 70 Q180 20 360 70 T720 70 T1080 70 T1440 70 T1800 70 T2160 70 T2520 70 T2880 70 V120 H0Z"/></svg>
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 80 Q120 40 240 80 T480 80 T720 80 T960 80 T1200 80 T1440 80 T1680 80 T1920 80 T2160 80 T2400 80 T2640 80 T2880 80 V120 H0Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ===================== 2. SOBRE ===================== -->
+    <section class="section section--alt" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container about__grid">
+        <div class="about__text" data-reveal="left">
+          <div class="rope" aria-hidden="true"></div>
+          <h2 class="section__title" id="titulo-sobre">Sobre o GC</h2>
+          <p>O GC Ancorados é o grupo de crescimento de adolescentes de 15 a 17 anos do ministério de jovens A13, da CC Videira Sul.</p>
+          <p>Somos um grupo que decidiu lançar âncora em Jesus. Não importa a maré: a gente segura junto. Ninguém navega sozinho.</p>
+          <p>Se você tem de 15 a 17 anos e quer fazer parte, chama a gente.</p>
+        </div>
+
+        <div class="about__side" data-reveal="right" data-d="1">
+          <figure class="photo about__photo" data-tilt="4">
+            <button class="photo__media" type="button" data-lightbox data-full="assets/images/sobre.webp"
+                    data-alt="Oito integrantes do GC Ancorados lado a lado, alguns abraçados, em frente a uma parede clara."
+                    aria-label="Ampliar foto dos integrantes do GC">
+              <img src="assets/images/sobre.webp"
+                   srcset="assets/images/sobre-sm.webp 700w, assets/images/sobre.webp 1200w"
+                   sizes="(max-width: 960px) 92vw, 640px"
+                   width="1200" height="645" loading="lazy"
+                   alt="Oito integrantes do GC Ancorados lado a lado, alguns abraçados, em frente a uma parede clara.">
+              <span class="photo__hint" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+            </button>
+          </figure>
+          <ul class="facts" aria-label="Resumo">
+            <li class="fact"><span class="fact__label">Para quem</span><strong>15 a 17 anos</strong></li>
+            <li class="fact"><span class="fact__label">Ministério</span><strong>Jovens A13</strong></li>
+            <li class="fact"><span class="fact__label">Igreja</span><strong>CC Videira Sul</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. O QUE ROLA ===================== -->
+    <section class="section" id="o-que-rola" aria-labelledby="titulo-rola">
+      <div class="container rola__grid">
+        <div data-reveal>
+          <p class="eyebrow">Todo sábado</p>
+          <h2 class="section__title" id="titulo-rola">O que rola no GC</h2>
+          <p class="lead">É isso que a gente faz juntos.</p>
+          <a class="text-link" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener">Quero ir no próximo sábado</a>
+        </div>
+        <!-- Quando tiver o roteiro real de um sábado (chegada, dinâmica, etc.), dá para detalhar cada item. -->
+        <ol class="rola__list">
+          <li class="rola__item" data-reveal data-spot><span class="rola__num">01</span><span class="rola__name">Louvor</span><svg class="rola__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></li>
+          <li class="rola__item" data-reveal data-d="1" data-spot><span class="rola__num">02</span><span class="rola__name">Papo reto sobre a Bíblia</span><svg class="rola__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></li>
+          <li class="rola__item" data-reveal data-d="2" data-spot><span class="rola__num">03</span><span class="rola__name">Amizade de verdade</span><svg class="rola__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></li>
+          <li class="rola__item" data-reveal data-d="3" data-spot><span class="rola__num">04</span><span class="rola__name">Muita resenha</span><svg class="rola__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 4. FOTOS (PILHA) ===================== -->
+    <section class="section section--alt" id="fotos" aria-labelledby="titulo-fotos">
+      <div class="container fotos__grid">
+        <div class="fotos__text" data-reveal="left">
+          <p class="eyebrow">A galera</p>
+          <h2 class="section__title" id="titulo-fotos">Quem anda junto</h2>
+          <p>Toque na foto, arraste ou use as setas para passar para a próxima. Quer ver melhor? Toque em ampliar.</p>
+        </div>
+
+        <div class="stack" data-stack data-reveal="right" data-d="1">
+          <div class="stack__cards" tabindex="0" role="group" aria-roledescription="carrossel"
+               aria-label="Fotos do GC Ancorados. Use as setas do teclado para passar de foto.">
+            <figure class="stack__card photo" data-pos="0" data-full="assets/images/sabado.webp">
+              <div class="photo__media">
+                <img src="assets/images/sabado.webp"
+                     srcset="assets/images/sabado-sm.webp 640w, assets/images/sabado.webp 1200w"
+                     sizes="(max-width: 960px) 92vw, 640px" width="1200" height="870" loading="lazy" draggable="false"
+                     style="object-position: 50% 40%"
+                     alt="Integrantes do GC Ancorados posando juntos em um pátio à noite, alguns fazendo sinal de joinha.">
+              </div>
+            </figure>
+            <figure class="stack__card photo" data-pos="1" data-full="assets/images/hero.webp">
+              <div class="photo__media">
+                <img src="assets/images/hero.webp"
+                     srcset="assets/images/hero-sm.webp 640w, assets/images/hero.webp 1200w"
+                     sizes="(max-width: 960px) 92vw, 640px" width="1200" height="1052" loading="lazy" draggable="false"
+                     style="object-position: 50% 12%"
+                     alt="Grupo de adolescentes e jovens do GC Ancorados reunidos à noite, fazendo sinais com as mãos para a foto.">
+              </div>
+            </figure>
+            <figure class="stack__card photo" data-pos="2" data-full="assets/images/sobre.webp">
+              <div class="photo__media">
+                <img src="assets/images/sobre.webp"
+                     srcset="assets/images/sobre-sm.webp 700w, assets/images/sobre.webp 1200w"
+                     sizes="(max-width: 960px) 92vw, 640px" width="1200" height="645" loading="lazy" draggable="false"
+                     alt="Oito integrantes do GC Ancorados lado a lado, alguns abraçados, em frente a uma parede clara.">
+              </div>
+            </figure>
+          </div>
+
+          <div class="stack__controls">
+            <button class="icon-btn" type="button" data-stack-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+            <span class="stack__counter" data-stack-counter aria-live="polite">1 / 3</span>
+            <button class="icon-btn" type="button" data-stack-next aria-label="Próxima foto"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <button class="btn btn--ghost btn--small" type="button" data-stack-open>
+              <svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Ampliar
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. VERSÍCULO (FAIXA) ===================== -->
+    <section class="verse-band" aria-label="Versículo">
+      <div class="wave wave--top" aria-hidden="true" style="--wave-fill: var(--color-night)">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 70 Q180 20 360 70 T720 70 T1080 70 T1440 70 T1800 70 T2160 70 T2520 70 T2880 70 V120 H0Z"/></svg>
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 80 Q120 40 240 80 T480 80 T720 80 T960 80 T1200 80 T1440 80 T1680 80 T1920 80 T2160 80 T2400 80 T2640 80 T2880 80 V120 H0Z"/></svg>
+      </div>
+      <div class="verse-band__bg" data-parallax aria-hidden="true">
+        <img src="assets/images/sabado.webp" alt="" width="1200" height="870" loading="lazy">
+      </div>
+      <div class="container verse-band__inner" data-reveal>
+        <div class="verse-band__drop" aria-hidden="true">
+          <span class="drop__rope"></span>
+          <svg class="drop__anchor" focusable="false"><use href="#i-anchor"/></svg>
+        </div>
+        <blockquote>
+          <p>“Temos esta esperança como <em>âncora da alma</em>, firme e segura.”</p>
+          <cite>Hebreus 6:19</cite>
+        </blockquote>
+      </div>
+      <div class="wave wave--bottom" aria-hidden="true" style="--wave-fill: var(--color-ink)">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 70 Q180 20 360 70 T720 70 T1080 70 T1440 70 T1800 70 T2160 70 T2520 70 T2880 70 V120 H0Z"/></svg>
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none" focusable="false"><path d="M0 80 Q120 40 240 80 T480 80 T720 80 T960 80 T1200 80 T1440 80 T1680 80 T1920 80 T2160 80 T2400 80 T2640 80 T2880 80 V120 H0Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ===================== 6. PRIMEIRA VEZ ===================== -->
+    <section class="section" id="primeira-vez" aria-labelledby="titulo-primeira">
+      <div class="container first__grid">
+        <div class="first__text" data-reveal="left">
+          <h2 id="titulo-primeira">Para quem está chegando pela primeira vez</h2>
+          <p>O GC é para adolescentes de 15 a 17 anos. Pais e responsáveis também podem falar direto com o GC: <a class="text-link" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener">(85) 98799-0440</a>.</p>
+
+          <ol class="steps">
+            <li class="step" data-spot="keep">
+              <span class="step__n" aria-hidden="true">1</span>
+              <div><h3>Chama no WhatsApp</h3><p>Conta que você tem de 15 a 17 anos e quer conhecer o GC.</p></div>
+            </li>
+            <li class="step" data-spot="keep">
+              <span class="step__n" aria-hidden="true">2</span>
+              <div><h3>Recebe o local</h3><p>A gente te passa onde o encontro de sábado vai acontecer.</p></div>
+            </li>
+            <li class="step" data-spot="keep">
+              <span class="step__n" aria-hidden="true">3</span>
+              <div><h3>Chega no sábado</h3><p>É só chegar às 14h30. Ninguém navega sozinho.</p></div>
+            </li>
+          </ol>
+
+          <a class="btn btn--primary btn--magnetic" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Falar com o GC
+          </a>
+        </div>
+
+        <!-- GC e culto são compromissos diferentes: nunca juntar os horários ou o local. -->
+        <div class="first__cards" data-reveal="right" data-d="1">
+          <article class="meet-card">
+            <p class="eyebrow">GC Ancorados · todo sábado</p>
+            <p class="time">14h30</p>
+            <p class="meet-card__note">O local você recebe falando com a gente no WhatsApp.</p>
+            <div class="countdown" data-countdown="gc" role="timer" aria-label="Tempo até o próximo GC">
+              <span class="countdown__cell"><span class="countdown__num" data-cd="d">--</span><span class="countdown__label">dias</span></span>
+              <span class="countdown__cell"><span class="countdown__num" data-cd="h">--</span><span class="countdown__label">horas</span></span>
+              <span class="countdown__cell"><span class="countdown__num" data-cd="m">--</span><span class="countdown__label">min</span></span>
+              <span class="countdown__cell"><span class="countdown__num" data-cd="s">--</span><span class="countdown__label">seg</span></span>
+            </div>
+            <button class="btn btn--ghost btn--small meet-card__action" type="button" data-calendar="gc">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-label>Adicionar à agenda</span>
+            </button>
+          </article>
+
+          <article class="meet-card">
+            <p class="eyebrow">Culto · todo domingo</p>
+            <p class="time">17h00</p>
+            <p class="meet-card__note">CC Videira Sul.</p>
+            <button class="btn btn--ghost btn--small meet-card__action" type="button" data-calendar="culto">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-label>Adicionar à agenda</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CONTATO ===================== -->
+    <section class="section section--alt" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contact__grid">
+        <div class="contact__text" data-reveal="left">
+          <h2 id="titulo-contato">Vamos conversar?</h2>
+          <p class="lead">Escolha o assunto e a gente já deixa a mensagem pronta no WhatsApp.</p>
+
+          <fieldset class="chips" data-wa-chooser>
+            <legend class="visually-hidden">Assunto da mensagem</legend>
+            <label class="chip"><input type="radio" name="assunto" value="participar" checked><span>Quero participar</span></label>
+            <label class="chip"><input type="radio" name="assunto" value="responsavel"><span>Sou pai, mãe ou responsável</span></label>
+            <label class="chip"><input type="radio" name="assunto" value="duvida"><span>Tenho uma dúvida</span></label>
+          </fieldset>
+
+          <div class="wa-preview" aria-live="polite">
+            <p class="wa-preview__label">Prévia da mensagem</p>
+            <p class="wa-preview__text" data-wa-preview>Oi! Quero conhecer o GC Ancorados.</p>
+          </div>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary btn--magnetic" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener" data-wa-link>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Enviar no WhatsApp
+            </a>
+            <a class="text-link" href="https://www.instagram.com/gc.ancorados/" target="_blank" rel="noopener">@gc.ancorados no Instagram</a>
+          </div>
+        </div>
+
+        <div class="contact__logo-wrap" data-reveal="zoom" data-d="2">
+          <div data-tilt="7">
+            <img class="contact__logo" src="assets/logo.webp" width="610" height="630" loading="lazy"
+                 alt="Logo do GC dos Ancorados: uma âncora com ondas e corda, e o texto Hebreus 6:19.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/logo-sm.webp" width="340" height="351" loading="lazy" alt="">
+          <p>GC Ancorados<br>Ministério A13 · CC Videira Sul</p>
+        </div>
+        <nav aria-label="Rodapé">
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#o-que-rola">O que rola</a></li>
+            <li><a href="#fotos">Fotos</a></li>
+            <li><a href="#primeira-vez">Primeira vez</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer__social">
+          <a class="icon-btn" href="https://www.instagram.com/gc.ancorados/" target="_blank" rel="noopener" aria-label="Instagram do GC Ancorados"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+          <a class="icon-btn" href="https://wa.me/5585987990440?text=Oi!%20Quero%20conhecer%20o%20GC%20Ancorados" target="_blank" rel="noopener" aria-label="WhatsApp do GC Ancorados"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+          <a class="icon-btn" href="#inicio" aria-label="Voltar ao topo"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+        </div>
+      </div>
+      <p class="site-footer__copy">© 2026 GC Ancorados</p>
+    </div>
+  </footer>
+
+  <!-- Foto ampliada -->
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <button class="icon-btn lightbox__close" type="button" data-lightbox-close aria-label="Fechar foto"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption class="lightbox__bar">
+        <button class="icon-btn" type="button" data-lightbox-prev aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+        <span data-lightbox-count>1 / 3</span>
+        <button class="icon-btn" type="button" data-lightbox-next aria-label="Próxima foto"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
